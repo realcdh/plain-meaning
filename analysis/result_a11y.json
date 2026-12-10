@@ -1,0 +1,86 @@
+{
+ "axe": [
+  {
+   "page": "start",
+   "theme": "auto",
+   "violations": [],
+   "passes": 25
+  },
+  {
+   "page": "results-write",
+   "theme": "light",
+   "violations": [],
+   "passes": 29
+  },
+  {
+   "page": "results-read",
+   "theme": "light",
+   "violations": [],
+   "passes": 29
+  },
+  {
+   "page": "results-write",
+   "theme": "dark",
+   "violations": [],
+   "passes": 29
+  },
+  {
+   "page": "results-read",
+   "theme": "dark",
+   "violations": [],
+   "passes": 29
+  },
+  {
+   "page": "results-write",
+   "theme": "contrast",
+   "violations": [],
+   "passes": 29
+  },
+  {
+   "page": "results-read",
+   "theme": "contrast",
+   "violations": [],
+   "passes": 29
+  },
+  {
+   "page": "results-write",
+   "theme": "calm",
+   "violations": [],
+   "passes": 29
+  },
+  {
+   "page": "results-read",
+   "theme": "calm",
+   "violations": [],
+   "passes": 29
+  },
+  {
+   "page": "method",
+   "theme": "auto",
+   "violations": [],
+   "passes": 15
+  }
+ ],
+ "keyboard": {
+  "tabs_to_example_button": 10,
+  "results_by_enter": true,
+  "keep_by_space": true,
+  "skip_link_first": true
+ },
+ "reflow": {
+  "viewport": 320,
+  "text_scale": "1.8",
+  "scrollWidth": 320,
+  "clientWidth": 320,
+  "horizontal_scroll": false
+ },
+ "requests": {
+  "total": 15,
+  "other_origin": []
+ },
+ "summary": {
+  "axe_runs": 10,
+  "violation_nodes_total": 0,
+  "rules_violated": []
+ }
+}

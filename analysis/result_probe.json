@@ -1,0 +1,72 @@
+{
+ "The budget is still up in the air.": [
+  {
+   "idiom": "up in the air",
+   "p": 0.9642867785691492,
+   "flagged": true
+  }
+ ],
+ "The balloon floated up in the air.": [
+  {
+   "idiom": "up in the air",
+   "p": 0.004058017365351585,
+   "flagged": false
+  }
+ ],
+ "He spilled the beans about the merger.": [
+  {
+   "idiom": "spill the beans",
+   "p": 0.9963935892414615,
+   "flagged": true
+  }
+ ],
+ "She spilled the beans all over the kitchen floor.": [
+  {
+   "idiom": "spill the beans",
+   "p": 0.0872421965190397,
+   "flagged": false
+  }
+ ],
+ "At the end of the day, it's your call.": [
+  {
+   "idiom": "at the end of the day",
+   "p": 0.8426346365618922,
+   "flagged": true
+  }
+ ],
+ "I leave work at the end of the day.": [
+  {
+   "idiom": "at the end of the day",
+   "p": 0.3805096188024576,
+   "flagged": true
+  }
+ ],
+ "Can we touch base on Monday?": [
+  {
+   "idiom": "touch base",
+   "p": 0.9996198512179887,
+   "flagged": true
+  }
+ ],
+ "The runner had to touch base before the throw.": [
+  {
+   "idiom": "touch base",
+   "p": 0.9918037912738658,
+   "flagged": true
+  }
+ ],
+ "Please keep me in the loop.": [
+  {
+   "idiom": "in the loop",
+   "p": 0.23790881703057992,
+   "flagged": false
+  }
+ ],
+ "Don't drop the ball this time.": [
+  {
+   "idiom": "drop the ball",
+   "p": 0.4159671490610466,
+   "flagged": true
+  }
+ ]
+}

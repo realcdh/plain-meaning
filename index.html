@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plain Meaning — check figurative phrases before you send</title>
+<meta name="description" content="Finds idioms that are used figuratively in your message and shows their plain meaning. Runs in your browser; your text never leaves the page.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the checker</a>
+<header class="top">
+  <div class="wrap">
+    <h1>Plain Meaning</h1>
+    <p class="lede">Paste a message. It underlines idioms that are used <em>figuratively</em> in that sentence and shows what they mean in plain words. You decide what to change.</p>
+    <p class="privacy" id="privacy">Your text stays on this device. The model runs inside this page and nothing is uploaded.</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section aria-labelledby="settings-h" class="settings">
+    <h2 id="settings-h" class="visually-hidden">Reading settings</h2>
+    <div class="row">
+      <span class="lbl" id="size-l">Text size</span>
+      <div role="group" aria-labelledby="size-l">
+        <button type="button" data-size="-1">A−<span class="visually-hidden"> smaller text</span></button>
+        <button type="button" data-size="1">A+<span class="visually-hidden"> larger text</span></button>
+      </div>
+      <label class="inline"><input type="checkbox" id="spacing"> Wider line and letter spacing</label>
+      <label class="inline"><input type="checkbox" id="readable"> Plainer font</label>
+      <label class="inline">Colours
+        <select id="theme">
+          <option value="auto">Follow my device</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+          <option value="contrast">High contrast</option>
+          <option value="calm">Low contrast (calm)</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <section aria-labelledby="mode-h">
+    <h2 id="mode-h">What are you doing?</h2>
+    <div class="modes" role="radiogroup" aria-labelledby="mode-h">
+      <label class="mode"><input type="radio" name="mode" value="write" checked> <span><strong>Writing</strong> — check my message before I send it</span></label>
+      <label class="mode"><input type="radio" name="mode" value="read"> <span><strong>Reading</strong> — explain a message I received</span></label>
+    </div>
+
+    <label for="text" class="big">Your text</label>
+    <p class="hint" id="text-hint">English only. Up to about 3,000 words. Examples load sample text you can edit.</p>
+    <textarea id="text" rows="10" aria-describedby="text-hint" spellcheck="true"></textarea>
+
+    <div class="actions">
+      <button type="button" id="check" class="primary">Check text</button>
+      <button type="button" id="ex-work">Example: work email</button>
+      <button type="button" id="ex-school">Example: school notice</button>
+      <label class="inline">How much to show
+        <select id="sens">
+          <option value="default">Most figurative phrases (recommended)</option>
+          <option value="strict">Only the clearest ones (fewer flags)</option>
+        </select>
+      </label>
+    </div>
+    <p id="status" class="status" role="status" aria-live="polite">Loading…</p>
+  </section>
+
+  <section aria-labelledby="res-h" id="results" hidden>
+    <h2 id="res-h" tabindex="-1">Results</h2>
+    <p id="summary" class="summary"></p>
+    <div id="rendered" class="rendered" tabindex="0" aria-label="Your text with marked phrases"></div>
+    <div class="copyrow">
+      <button type="button" id="copy-gloss" hidden>Copy text with plain meanings added</button>
+    </div>
+    <ol id="cards" class="cards"></ol>
+    <details class="lit" id="lit-box" hidden>
+      <summary>Phrases read as literal here (not marked)</summary>
+      <ul id="lit"></ul>
+    </details>
+  </section>
+
+  <section aria-labelledby="why-h" class="why">
+    <h2 id="why-h">Why this exists</h2>
+    <p>Idioms like “touch base”, “ballpark figure” or “on the back burner” mean something different from their words. Many readers — autistic people, people reading in a second language, people using text-to-speech, tired people — can lose the meaning or have to guess. Research on autistic and non-autistic communication finds that misunderstandings happen <em>between</em> different communication styles, not because one side is broken, so a fair fix is to make writing clearer at the source.</p>
+    <p>Plain Meaning helps the writer see which phrases are figurative <em>in this sentence</em> — “at the end of the day” is literal in “I leave work at the end of the day” — and helps a reader get a plain meaning without asking. It never rewrites your text.</p>
+    <p><a href="method.html">How it works and how accurate it is</a> · <a href="https://github.com/realcdh/plain-meaning">Source code</a></p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Phrase list and labels: MAGPIE corpus (CC BY 4.0). Plain meanings: Wiktionary (CC BY-SA 4.0). Model: all-MiniLM-L6-v2 (Apache-2.0), run with transformers.js and ONNX Runtime Web. <a href="method.html#credits">Full credits</a>.</p>
+</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

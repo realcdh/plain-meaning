@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Plain Meaning — browser vs Python parity</title></head>
+<body><h1>Browser vs Python parity</h1><p id="state" role="status">running…</p><pre id="out"></pre>
+<script type="module">
+import * as engine from '../js/engine.js';
+await engine.load();
+const rows = await fetch('parity.json').then(r => r.json());
+const thr = engine.info().threshold;
+let maxd = 0, flips = 0; const t0 = performance.now(); const per = [];
+for (const r of rows) {
+  const p = await engine.score(r.sentence, r.a, r.b, r.idiom);
+  const d = Math.abs(p - r.p_python); maxd = Math.max(maxd, d);
+  if ((p >= thr) !== (r.p_python >= thr)) flips++;
+  per.push({ id: r.id, p_js: p, p_py: r.p_python });
+}
+const res = { n: rows.length, max_abs_diff: maxd, decision_flips: flips, threshold: thr, ms_per_sentence: (performance.now() - t0) / rows.length };
+document.getElementById('out').textContent = JSON.stringify(res, null, 1);
+window.__per = per;
+document.getElementById('state').textContent = 'done';
+</script></body></html>

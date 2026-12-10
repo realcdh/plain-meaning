@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plain Meaning — method and measured accuracy</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <h1>How Plain Meaning works</h1>
+  <p class="lede">Every number on this page is read from <code>data/results.json</code>, written by the analysis scripts in the repository.</p>
+  <p><a href="index.html">Back to the checker</a></p>
+</div></header>
+<main id="main" class="wrap">
+
+<h2>The problem it measures</h2>
+<p>A dictionary can tell you that “at the end of the day” is an idiom. It cannot tell you whether <em>this</em> sentence uses it figuratively (“at the end of the day, it's your call”) or literally (“I leave work at the end of the day”). A checker that underlines every dictionary hit would wrongly flag every literal use. Plain Meaning adds a small context model so the writer sees fewer false alarms, while still catching almost every figurative use.</p>
+
+<h2>Pipeline (all in the browser)</h2>
+<ol>
+  <li><strong>Find phrases.</strong> A rule-based finder looks for <span data-r="types"></span> known idioms, allowing inflection (“spilled the beans”), dropped or swapped articles, one or two inserted words, hyphens and “someone's” slots.</li>
+  <li><strong>Read the sentence.</strong> A 23 MB quantized sentence encoder (all-MiniLM-L6-v2, ONNX) gives a vector for the idiom's words in context, for the whole sentence, and for the idiom on its own.</li>
+  <li><strong>Decide.</strong> A logistic regression on those three vectors gives the chance the use is figurative. Its threshold was fixed on the development set so that about 95 % of figurative uses stay flagged.</li>
+  <li><strong>Explain.</strong> Figurative uses get a plain meaning from Wiktionary (available for <span data-r="gloss"></span> of the idioms). Nothing is rewritten automatically.</li>
+  <li><strong>Vague time words</strong> (“soon”, “ASAP”, “when you get a chance”) are found by a fixed list, not by the model, and are labelled that way.</li>
+</ol>
+
+<h2>Data</h2>
+<p>MAGPIE (Haagsma, Bos and Nissim, LREC 2020): <span data-r="n"></span> sentences from the British National Corpus where each use of a potentially idiomatic expression was labelled figurative or literal by crowd annotators (only labels with at least 75 % agreement). Two official splits: a <strong>random</strong> split, and a <strong>type</strong> split in which the test idioms never appear in training.</p>
+
+<h2>Results on held-out test sentences</h2>
+<p>“False alarms” = literal uses that get underlined. “Figurative caught” = figurative uses that get underlined. Brackets show 95 % intervals from a bootstrap over idiom types.</p>
+<div id="tables"></div>
+
+<h2>Other checks</h2>
+<ul>
+  <li>Phrase finder recall: it finds the annotated idiom in <span data-r="matcher"></span> of all MAGPIE sentences.</li>
+  <li>Browser = Python: the in-browser model reproduces the Python scores on 150 held-out sentences (see <code>test/parity.html</code>; result in the repository README).</li>
+</ul>
+
+<h2>What we tried and dropped</h2>
+<ul>
+  <li>Idiom-span vector only, and span + sentence vectors: both lower than the final model on both splits (rows in the tables above).</li>
+  <li>Per-idiom majority label: strong when the idiom is common in training (random split), useless for idioms it has never seen (type split) — it falls back to “always figurative”.</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+  <li>Training sentences are British books, news and transcripts from the 1980s–90s, not emails or school notices. Accuracy on workplace messages was not measured.</li>
+  <li>Only idioms in the MAGPIE list (<span data-r="types2"></span>) are found. New slang, metaphors and sarcasm are not.</li>
+  <li>English only.</li>
+  <li>The plain meaning is the first Wiktionary sense not tagged “literally” (idiomatic senses first). It is sometimes formal or broad.</li>
+  <li>The tool says nothing about how any individual reader understands language. It marks phrases that many readers — including autistic readers, second-language readers and screen-reader users — report having to guess at, and leaves the choice to the writer.</li>
+</ul>
+
+<h2 id="credits">Credits and licences</h2>
+<ul>
+  <li>MAGPIE corpus — Hessel Haagsma, Johan Bos, Malvina Nissim — CC BY 4.0 — <a href="https://github.com/hslh/magpie-corpus">github.com/hslh/magpie-corpus</a></li>
+  <li>Plain meanings — English Wiktionary contributors, read through the Kaikki.org machine-readable extract — CC BY-SA 4.0 (the derived <code>data/idioms.json</code> is shared under the same licence)</li>
+  <li>all-MiniLM-L6-v2 — sentence-transformers, ONNX export by Xenova — Apache-2.0</li>
+  <li>transformers.js — Hugging Face — Apache-2.0 · ONNX Runtime Web — Microsoft — MIT</li>
+  <li>Code — MIT. Built with help from an AI coding assistant (Claude); all measurements come from the scripts in the repository.</li>
+</ul>
+</main>
+<footer class="wrap foot"><p><a href="index.html">Checker</a> · <a href="https://github.com/realcdh/plain-meaning">Source code</a></p></footer>
+<script type="module" src="js/method.js"></script>
+</body>
+</html>

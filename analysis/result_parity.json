@@ -1,0 +1,10 @@
+{
+ "n": 150,
+ "max_abs_diff": 0.11486532573998401,
+ "decision_flips": 0,
+ "threshold": 0.368227,
+ "ms_per_sentence": 19.786666666666665,
+ "other_origin_requests": [],
+ "median_abs_diff": 7.889575350241617e-06,
+ "n_over_0_01": 18
+}
