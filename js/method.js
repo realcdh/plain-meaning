@@ -12,7 +12,7 @@ const NAMES = { 'B1_flag_every_hit': 'Baseline 1 — underline every dictionary 
 const TITLE = { random: 'Random split — idioms seen in training (this is how the app works: it only looks for listed idioms)',
   type: 'Type split — idioms never seen in training (harder: how well it generalises)' };
 let html = '';
-for (const run of r.experiment.runs) {
+for (const run of [...r.experiment.runs].sort((a, b) => (a.split !== 'random') - (b.split !== 'random'))) {  // the app's setting first
   html += `<table><caption>${TITLE[run.split]} · test n = ${run.sizes.test.toLocaleString('en')}, ${pct(run.test_literal_share)} literal</caption>
   <thead><tr><th scope="col">Method</th><th scope="col">False alarms</th><th scope="col">Figurative caught</th><th scope="col">Accuracy</th><th scope="col">Literal F1</th></tr></thead><tbody>`;
   const rows = [...Object.entries(run.baselines).filter(([k]) => NAMES[k]), ...Object.entries(run.models)];
@@ -27,3 +27,18 @@ for (const run of r.experiment.runs) {
   html += '</tbody></table>';
 }
 document.getElementById('tables').innerHTML = html;
+
+const o = r.outside;
+if (o) {
+  const e = o.email, h = o.email_hand_check, w = o.semeval_web;
+  set('em-n', e.n_emails.toLocaleString('en')); set('em-has', `${e.with_listed_idiom} (${pct(e.with_listed_idiom / e.n_emails)})`);
+  set('em-hits', h.hits); set('em-prec', `${h.phrase_correct} (${pct(h.finder_precision)})`);
+  set('em-marks', h.all_marks); set('em-right', `${h.figurative_marked} (${pct(h.marks_that_are_right)})`);
+  set('em-base', pct(h.flag_everything_marks_right)); set('em-lit', `${h.literal_marked} of ${h.literal}`);
+  set('sw-n', `${w.n_literal} literal and ${w.n_idiomatic} figurative`);
+  set('sw-fa0', `${w.before_name_rule.false_alarms} of ${w.n_literal}`); set('sw-rec0', `${w.before_name_rule.caught} of ${w.n_idiomatic}`);
+  set('em-hits2', e.idiom_hits);
+  if (r.agreement) { set('ag-n', `${r.agreement.agreed} of ${r.agreement.n}`); set('ag-k', r.agreement.kappa.toFixed(2)); }
+  if (r.matcher_v1) { set('m1-rec', pct(r.matcher_v1.recall)); set('m1-hits', r.matcher_v1.email_hits); }
+  set('sw-fa', `${w.false_alarms} of ${w.n_literal}`); set('sw-rec', `${w.caught} of ${w.n_idiomatic}`);
+}

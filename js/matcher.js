@@ -30,7 +30,14 @@ const IRREGULAR = {
   better: 'good', best: 'good', worse: 'bad', worst: 'bad',
 };
 const ARTICLES = new Set(['a', 'an', 'the']);
-const POSSESSIVE = new Set(['my', 'your', 'his', 'her', 'its', 'our', 'their', "one's", 'whose']);
+const FUNC = new Set(['to', 'in', 'on', 'at', 'with', 'for', 'of', 'by', 'from', 'under', 'over', 'up', 'out', 'off', 'into', 'as']);
+// an inserted word ("jumped *right* on the bandwagon") may not start a new phrase ("give *you* a heads-up" is not
+// "give head"); two-word idioms take no inserted article either
+const NO_GAP = new Set([...FUNC, 'and', 'or', 'but', 'which', 'who',
+  'i', 'you', 'he', 'she', 'it', 'we', 'they', 'is', 'are', 'was', 'were', 'be', 'will', 'would', 'can', 'could']);
+const POSSESSIVE_WORDS = ['my', 'your', 'his', 'her', 'its', 'our', 'their', "one's", 'whose'];
+const POSSESSIVE = new Set(POSSESSIVE_WORDS);
+const DET = new Set([...ARTICLES, ...POSSESSIVE_WORDS, 'this', 'that', 'these', 'those', 'some', 'any', 'no', 'every', 'each']);
 const OBJECT = new Set(['me', 'you', 'him', 'her', 'it', 'us', 'them', 'someone', 'somebody', 'everyone', 'everybody',
   'anyone', 'anybody', 'people', 'one', 'myself', 'yourself', 'himself', 'herself', 'itself', 'ourselves',
   'themselves', 'oneself']);
@@ -69,13 +76,20 @@ export function compile(idiom) {
     if (ARTICLES.has(t)) pat.push({ kind: 'article' });
     else if (SLOT_POSS.has(t)) pat.push({ kind: 'poss' });
     else if (SLOT_OBJ.has(t) && toks.length > 2) pat.push({ kind: 'obj' });
-    else pat.push({ kind: 'word', forms: new Set(forms(t)), raw: t });
+    else pat.push({ kind: 'word', forms: new Set(forms(t).filter(x => x === t || x.length >= 3 || x === IRREGULAR[t])), raw: t });
   }
   // leading/trailing articles are optional noise; keep inner ones as optional
   while (pat.length && pat[0].kind === 'article') pat.shift();
   while (pat.length && pat[pat.length - 1].kind === 'article') pat.pop();
   const anchors = pat.filter(p => p.kind === 'word');
-  return { idiom, pat, nWords: anchors.length, first: anchors[0] };
+  // two-word idioms opening with a function word ("to a turn", "with a will") are easy to hit by accident
+  // ("to turn"): there the inner article is required
+  // two-word idioms that open with a preposition ("to a turn", "in the can", "on the button", "with a will") are
+  // easy to hit by accident ("to turn off", "in the business"): there the inner article (or another determiner) is
+  // required and no extra words may be inserted
+  const loose = anchors.length <= 2 && FUNC.has(anchors[0]?.raw);
+  if (loose) for (const p of pat) if (p.kind === 'article') p.required = true;
+  return { idiom, pat, nWords: anchors.length, first: anchors[0], tight: loose };
 }
 
 function wordMatches(p, w) {
@@ -91,7 +105,7 @@ function matchAt(pat, W, i, maxGap) {
     const p = pat[k];
     if (j >= W.length) return -1;
     const w = W[j].w.toLowerCase().replace(/’/g, "'");
-    if (p.kind === 'article') { if (ARTICLES.has(w)) j++; k++; continue; }
+    if (p.kind === 'article') { if (ARTICLES.has(w) || (p.required && DET.has(w))) j++; else if (p.required) return -1; k++; continue; }
     if (p.kind === 'poss') {
       if (POSSESSIVE.has(w) || /'s?$/.test(w)) { j++; k++; continue; }
       // "the boss's" / "my old friend's": up to 3 words ending in a possessive
@@ -107,7 +121,7 @@ function matchAt(pat, W, i, maxGap) {
     }
     // word
     if (wordMatches(p, w)) { j++; k++; continue; }
-    if (k > 0 && gaps < maxGap && j > i) { gaps++; j++; continue; }   // inserted word ("jumped right on the bandwagon")
+    if (k > 0 && gaps < maxGap && j > i && !NO_GAP.has(w)) { gaps++; j++; continue; }   // inserted word ("jumped right on the bandwagon")
     return -1;
   }
   return j;
@@ -125,7 +139,7 @@ export class Matcher {
         if (c.pat[0].kind === 'word' && !wordMatches(c.pat[0], W[i].w)) continue;
         if (c.pat[0].kind === 'poss' && !(POSSESSIVE.has(W[i].w.toLowerCase()) || /'s?$/.test(W[i].w))) continue;
         if (c.pat[0].kind === 'obj') continue; // patterns never start with a slot after compile in MAGPIE; skip
-        const e = matchAt(c.pat, W, i, this.maxGap);
+        const e = matchAt(c.pat, W, i, c.tight ? 0 : this.maxGap);
         if (e > i) hits.push({ idiom: c.idiom, a: W[i].a, b: W[e - 1].b, nWords: c.nWords });
       }
     }

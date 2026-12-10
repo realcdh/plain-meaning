@@ -16,7 +16,7 @@
 <main id="main" class="wrap">
 
 <h2>The problem it measures</h2>
-<p>A dictionary can tell you that “at the end of the day” is an idiom. It cannot tell you whether <em>this</em> sentence uses it figuratively (“at the end of the day, it's your call”) or literally (“I leave work at the end of the day”). A checker that underlines every dictionary hit would wrongly flag every literal use. Plain Meaning adds a small context model so the writer sees fewer false alarms, while still catching almost every figurative use.</p>
+<p>A dictionary can tell you that “up in the air” is an idiom. It cannot tell you whether <em>this</em> sentence uses it figuratively (“the budget is still up in the air”) or literally (“the balloon floated up in the air”). A checker that underlines every dictionary hit would wrongly flag every literal use. Plain Meaning adds a small context model so the writer sees fewer false alarms, while still catching almost every figurative use.</p>
 
 <h2>Pipeline (all in the browser)</h2>
 <ol>
@@ -40,15 +40,22 @@
   <li>Browser = Python: the in-browser model reproduces the Python scores on 150 held-out sentences (see <code>test/parity.html</code>; result in the repository README).</li>
 </ul>
 
+<h2>Outside the training data</h2>
+<ul>
+  <li>Workplace email (Enron emails from AESLC, a public email dataset): of <span data-r="em-n"></span> emails, <span data-r="em-has"></span> contain a listed idiom. We read all <span data-r="em-hits"></span> phrases the finder reported. <span data-r="em-prec"></span> really were the idiom (the rest were accidental word sequences such as “a pro game on Thursday”). The model marked <span data-r="em-marks"></span> of them, and <span data-r="em-right"></span> of those marks were figurative uses; marking every hit would have been right <span data-r="em-base"></span> of the time. It marked <span data-r="em-lit"></span> literal uses. Two AI annotators labelled these separately (the coding assistant, and a second agent that never saw the first labels), not people; they agreed on <span data-r="ag-n"></span> phrases (Cohen's κ <span data-r="ag-k"></span>).</li>
+  <li>Web sentences (SemEval-2022 Task 2, English rows for the 8 idioms both lists share: <span data-r="sw-n"></span> uses): at first the model marked <span data-r="sw-fa0"></span> literal uses and caught <span data-r="sw-rec0"></span> figurative ones. Almost all of those literal uses were names and titles (“Basket Case 2”, “Banana Republic coupons”), so the app now skips a phrase written in Title Case. After that rule: <span data-r="sw-fa"></span> literal uses marked, <span data-r="sw-rec"></span> figurative caught. The rule was written after reading these rows, so this second number is not a held-out result.</li>
+</ul>
+
 <h2>What we tried and dropped</h2>
 <ul>
+  <li>A looser phrase finder: it found <span data-r="m1-rec"></span> of MAGPIE idioms, but in the same emails it reported <span data-r="m1-hits"></span> idiom hits instead of <span data-r="em-hits2"></span>, and more than half of its figurative marks were “in the … of” read as “in the offing”. The current finder accepts only inflected forms of three or more letters, and short idioms that start with a preposition take no inserted words.</li>
   <li>Idiom-span vector only, and span + sentence vectors: both lower than the final model on both splits (rows in the tables above).</li>
   <li>Per-idiom majority label: strong when the idiom is common in training (random split), useless for idioms it has never seen (type split) — it falls back to “always figurative”.</li>
 </ul>
 
 <h2>Limits</h2>
 <ul>
-  <li>Training sentences are British books, news and transcripts from the 1980s–90s, not emails or school notices. Accuracy on workplace messages was not measured.</li>
+  <li>Training sentences are British books, news and transcripts from the 1980s–90s. The email check above is one corpus labelled by two AI annotators, not people; school notices were not measured.</li>
   <li>Only idioms in the MAGPIE list (<span data-r="types2"></span>) are found. New slang, metaphors and sarcasm are not.</li>
   <li>English only.</li>
   <li>The plain meaning is the first Wiktionary sense not tagged “literally” (idiomatic senses first). It is sometimes formal or broad.</li>

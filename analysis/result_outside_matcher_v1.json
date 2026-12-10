@@ -1,0 +1,97 @@
+{
+ "email": {
+  "n_emails": 2000,
+  "with_listed_idiom": 403,
+  "with_figurative_mark": 258,
+  "with_vague_time": 226,
+  "idiom_hits": 562,
+  "marked_figurative": 337,
+  "top_marked": [
+   [
+    "in the offing",
+    187
+   ],
+   [
+    "in light of",
+    10
+   ],
+   [
+    "make a move",
+    7
+   ],
+   [
+    "have a cow",
+    5
+   ],
+   [
+    "in the pipeline",
+    5
+   ],
+   [
+    "in the long run",
+    4
+   ],
+   [
+    "up and running",
+    4
+   ],
+   [
+    "with a will",
+    4
+   ],
+   [
+    "to a turn",
+    4
+   ],
+   [
+    "pick someone's brain",
+    4
+   ],
+   [
+    "give head",
+    4
+   ],
+   [
+    "face to face",
+    4
+   ],
+   [
+    "touch base",
+    4
+   ],
+   [
+    "get the better of",
+    3
+   ],
+   [
+    "drop someone a line",
+    3
+   ]
+  ]
+ },
+ "semeval_web": {
+  "n": 137,
+  "n_literal": 27,
+  "n_idiomatic": 110,
+  "idiom_types": [
+   "banana republic",
+   "basket case",
+   "couch potato",
+   "dutch courage",
+   "pecking order",
+   "rock bottom",
+   "shrinking violet",
+   "sitting duck"
+  ],
+  "finder_found": 112,
+  "false_alarms": 0,
+  "caught": 87,
+  "false_alarm_rate": 0.0,
+  "figurative_recall": 0.7909090909090909,
+  "before_name_rule": {
+   "false_alarms": 21,
+   "caught": 91
+  }
+ },
+ "email_hand_check": null
+}

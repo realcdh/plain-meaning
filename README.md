@@ -37,6 +37,7 @@ Light, dark, high-contrast and low-contrast colours (or follow the device), adju
 - Plain meanings: English Wiktionary (via the Kaikki.org extract) — CC BY-SA 4.0; `data/idioms.json` is shared under CC BY-SA 4.0.
 - Model: sentence-transformers/all-MiniLM-L6-v2, ONNX export by Xenova — Apache-2.0.
 - Runtime: transformers.js (Apache-2.0), ONNX Runtime Web (MIT).
+- Evaluation only, not included: AESLC (Zhang & Tetreault, ACL 2019; Enron emails) and SemEval-2022 Task 2 data (Tayyar Madabushi et al.). `analysis/` holds our labels and results, not their text.
 - An AI coding assistant (Claude) helped write the code.
 
 This tool marks phrases that many readers have to guess at. It says nothing about how any one person reads, and the writer always decides.

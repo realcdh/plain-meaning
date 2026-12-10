@@ -1,0 +1,1671 @@
+{
+"annotator": "one annotator (the AI coding assistant), reading each snippet once; labels only, no email text",
+"rules": "phrase_is_the_idiom = the words of the listed idiom are really there as a phrase (not an accidental word sequence); figurative = that phrase is used in its idiomatic sense in this email",
+"labels": [
+{
+"hit": 0,
+"email": 1,
+"idiom": "on the back of",
+"p": 0.022,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 1,
+"email": 13,
+"idiom": "get someone's back up",
+"p": 0.5156,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 2,
+"email": 36,
+"idiom": "in black and white",
+"p": 0.459,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 3,
+"email": 59,
+"idiom": "to the letter",
+"p": 0.0028,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 4,
+"email": 59,
+"idiom": "sit tight",
+"p": 0.9968,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 5,
+"email": 98,
+"idiom": "mark time",
+"p": 0.9918,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 6,
+"email": 118,
+"idiom": "start off on the wrong foot",
+"p": 0.9755,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 7,
+"email": 129,
+"idiom": "in the long run",
+"p": 0.9755,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 8,
+"email": 141,
+"idiom": "in the pipeline",
+"p": 0.1536,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 9,
+"email": 148,
+"idiom": "get the better of",
+"p": 0.9906,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 10,
+"email": 149,
+"idiom": "have a few",
+"p": 0.0003,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 11,
+"email": 161,
+"idiom": "up and running",
+"p": 0.9278,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 12,
+"email": 161,
+"idiom": "up and running",
+"p": 0.9759,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 13,
+"email": 161,
+"idiom": "make a move",
+"p": 0.8331,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 14,
+"email": 165,
+"idiom": "have a few",
+"p": 0.0878,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 15,
+"email": 167,
+"idiom": "name names",
+"p": 0.997,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 16,
+"email": 167,
+"idiom": "name names",
+"p": 0.9973,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 17,
+"email": 167,
+"idiom": "make a move",
+"p": 0.9852,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 18,
+"email": 213,
+"idiom": "have a few",
+"p": 0.0332,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 19,
+"email": 229,
+"idiom": "get it up",
+"p": 0.0509,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 20,
+"email": 231,
+"idiom": "in the long run",
+"p": 0.967,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 21,
+"email": 232,
+"idiom": "split the difference",
+"p": 0.9999,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 22,
+"email": 263,
+"idiom": "in the long run",
+"p": 0.94,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 23,
+"email": 263,
+"idiom": "save face",
+"p": 0.9999,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 24,
+"email": 281,
+"idiom": "drop someone a line",
+"p": 0.9864,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 25,
+"email": 290,
+"idiom": "go public",
+"p": 0.6628,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 26,
+"email": 291,
+"idiom": "the rest is history",
+"p": 0.9858,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 27,
+"email": 295,
+"idiom": "make a move",
+"p": 0.5593,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 28,
+"email": 314,
+"idiom": "get the better of",
+"p": 0.9659,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 29,
+"email": 321,
+"idiom": "pick someone's brain",
+"p": 0.9333,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 30,
+"email": 321,
+"idiom": "anything goes",
+"p": 0.5583,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 31,
+"email": 321,
+"idiom": "have been around",
+"p": 0.6118,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 32,
+"email": 331,
+"idiom": "get lost",
+"p": 0.036,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 33,
+"email": 335,
+"idiom": "hear things",
+"p": 0.0049,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 34,
+"email": 335,
+"idiom": "child's play",
+"p": 0.0038,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 35,
+"email": 346,
+"idiom": "in the loop",
+"p": 0.0079,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 36,
+"email": 354,
+"idiom": "in a nutshell",
+"p": 0.9964,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 37,
+"email": 356,
+"idiom": "up to speed",
+"p": 0.9233,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 38,
+"email": 367,
+"idiom": "have a cow",
+"p": 0.5862,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 39,
+"email": 367,
+"idiom": "have a cow",
+"p": 0.6146,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 40,
+"email": 367,
+"idiom": "have a cow",
+"p": 0.7229,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 41,
+"email": 367,
+"idiom": "have a cow",
+"p": 0.6524,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 42,
+"email": 367,
+"idiom": "have a cow",
+"p": 0.9426,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 43,
+"email": 370,
+"idiom": "have someone's number",
+"p": 0.0096,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 44,
+"email": 373,
+"idiom": "keep someone posted",
+"p": 0.9819,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 45,
+"email": 377,
+"idiom": "name names",
+"p": 0.8604,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 46,
+"email": 377,
+"idiom": "name names",
+"p": 0.8818,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 47,
+"email": 382,
+"idiom": "in the final analysis",
+"p": 0.9674,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 48,
+"email": 384,
+"idiom": "in the loop",
+"p": 0.7118,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 49,
+"email": 391,
+"idiom": "in a nutshell",
+"p": 0.9813,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 50,
+"email": 392,
+"idiom": "keep someone posted",
+"p": 0.3061,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 51,
+"email": 415,
+"idiom": "in light of",
+"p": 0.7669,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 52,
+"email": 454,
+"idiom": "face to face",
+"p": 0.9881,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 53,
+"email": 454,
+"idiom": "give head",
+"p": 0.6919,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 54,
+"email": 500,
+"idiom": "fit the bill",
+"p": 0.9337,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 55,
+"email": 540,
+"idiom": "in light of",
+"p": 0.8923,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 56,
+"email": 554,
+"idiom": "neck of the woods",
+"p": 0.9829,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 57,
+"email": 569,
+"idiom": "on someone's mind",
+"p": 0.5487,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 58,
+"email": 599,
+"idiom": "to the letter",
+"p": 0.0275,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 59,
+"email": 605,
+"idiom": "in the long run",
+"p": 0.9943,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 60,
+"email": 613,
+"idiom": "in my book",
+"p": 0.0297,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 61,
+"email": 613,
+"idiom": "drop someone a line",
+"p": 0.9947,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 62,
+"email": 680,
+"idiom": "once and for all",
+"p": 0.9888,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 63,
+"email": 683,
+"idiom": "have been around",
+"p": 0.6118,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 64,
+"email": 687,
+"idiom": "off the record",
+"p": 0.8419,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 65,
+"email": 707,
+"idiom": "in my book",
+"p": 0.0024,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 66,
+"email": 708,
+"idiom": "touch base",
+"p": 0.9999,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 67,
+"email": 740,
+"idiom": "hear things",
+"p": 0.0679,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 68,
+"email": 752,
+"idiom": "way to go",
+"p": 0.0253,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 69,
+"email": 764,
+"idiom": "on the back of",
+"p": 0.087,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 70,
+"email": 774,
+"idiom": "touch base",
+"p": 1.0,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 71,
+"email": 785,
+"idiom": "name names",
+"p": 0.994,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 72,
+"email": 810,
+"idiom": "sign on the dotted line",
+"p": 0.9978,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 73,
+"email": 824,
+"idiom": "behind someone's back",
+"p": 0.9131,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 74,
+"email": 824,
+"idiom": "head for the hills",
+"p": 0.9969,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 75,
+"email": 824,
+"idiom": "word of mouth",
+"p": 0.9927,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 76,
+"email": 833,
+"idiom": "smoke and mirrors",
+"p": 0.9971,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 77,
+"email": 840,
+"idiom": "err on the side of",
+"p": 0.731,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 78,
+"email": 861,
+"idiom": "in the pipeline",
+"p": 0.9979,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 79,
+"email": 894,
+"idiom": "game on",
+"p": 0.0011,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 80,
+"email": 899,
+"idiom": "under the weather",
+"p": 0.1878,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 81,
+"email": 931,
+"idiom": "on the skids",
+"p": 0.3374,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 82,
+"email": 937,
+"idiom": "in light of",
+"p": 0.9215,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 83,
+"email": 939,
+"idiom": "buy time",
+"p": 0.9599,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 84,
+"email": 947,
+"idiom": "bring home the bacon",
+"p": 0.9981,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 85,
+"email": 947,
+"idiom": "rank and file",
+"p": 0.9999,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 86,
+"email": 947,
+"idiom": "in the pipeline",
+"p": 0.9472,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 87,
+"email": 950,
+"idiom": "on edge",
+"p": 0.0559,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 88,
+"email": 960,
+"idiom": "in light of",
+"p": 0.9424,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 89,
+"email": 975,
+"idiom": "on the level",
+"p": 0.001,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 90,
+"email": 976,
+"idiom": "in the works",
+"p": 0.9211,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 91,
+"email": 984,
+"idiom": "under fire",
+"p": 0.9975,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 92,
+"email": 1019,
+"idiom": "have a few",
+"p": 0.1994,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 93,
+"email": 1019,
+"idiom": "have a few",
+"p": 0.063,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 94,
+"email": 1031,
+"idiom": "keep someone posted",
+"p": 0.1882,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 95,
+"email": 1038,
+"idiom": "go west",
+"p": 0.0039,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 96,
+"email": 1066,
+"idiom": "reinvent the wheel",
+"p": 1.0,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 97,
+"email": 1153,
+"idiom": "on someone's mind",
+"p": 0.9193,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 98,
+"email": 1154,
+"idiom": "to the letter",
+"p": 0.1223,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 99,
+"email": 1169,
+"idiom": "come to mind",
+"p": 0.9962,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 100,
+"email": 1169,
+"idiom": "weather the storm",
+"p": 0.9788,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 101,
+"email": 1169,
+"idiom": "come to mind",
+"p": 0.9887,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 102,
+"email": 1177,
+"idiom": "keep someone posted",
+"p": 0.8765,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 103,
+"email": 1185,
+"idiom": "the ball is in someone's court",
+"p": 0.9484,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 104,
+"email": 1216,
+"idiom": "join the club",
+"p": 0.0006,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 105,
+"email": 1220,
+"idiom": "pick someone's brain",
+"p": 0.9312,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 106,
+"email": 1224,
+"idiom": "keep your chin up",
+"p": 0.9625,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 107,
+"email": 1233,
+"idiom": "round the clock",
+"p": 0.9814,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 108,
+"email": 1257,
+"idiom": "have a few",
+"p": 0.0165,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 109,
+"email": 1258,
+"idiom": "take the fall",
+"p": 0.813,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 110,
+"email": 1261,
+"idiom": "keep someone posted",
+"p": 0.1527,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 111,
+"email": 1263,
+"idiom": "get off the ground",
+"p": 0.765,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 112,
+"email": 1272,
+"idiom": "in the loop",
+"p": 0.2199,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 113,
+"email": 1275,
+"idiom": "across the board",
+"p": 0.9655,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 114,
+"email": 1275,
+"idiom": "out of pocket",
+"p": 0.2928,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 115,
+"email": 1279,
+"idiom": "in light of",
+"p": 0.8474,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 116,
+"email": 1284,
+"idiom": "early bird",
+"p": 0.5258,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 117,
+"email": 1305,
+"idiom": "have a few",
+"p": 0.0354,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 118,
+"email": 1306,
+"idiom": "on the back of",
+"p": 0.0377,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 119,
+"email": 1329,
+"idiom": "keep a lid on",
+"p": 0.8451,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 120,
+"email": 1329,
+"idiom": "on board",
+"p": 0.0224,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 121,
+"email": 1329,
+"idiom": "at loggerheads",
+"p": 0.9747,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 122,
+"email": 1329,
+"idiom": "round the clock",
+"p": 0.8935,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 123,
+"email": 1330,
+"idiom": "eat like a horse",
+"p": 0.8002,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 124,
+"email": 1364,
+"idiom": "make a killing",
+"p": 0.9883,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 125,
+"email": 1381,
+"idiom": "keep someone posted",
+"p": 0.3058,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 126,
+"email": 1383,
+"idiom": "to the letter",
+"p": 0.0909,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 127,
+"email": 1386,
+"idiom": "touch base",
+"p": 1.0,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 128,
+"email": 1391,
+"idiom": "out on a limb",
+"p": 0.6216,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 129,
+"email": 1392,
+"idiom": "face to face",
+"p": 0.9965,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 130,
+"email": 1392,
+"idiom": "face to face",
+"p": 0.9958,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 131,
+"email": 1392,
+"idiom": "face to face",
+"p": 0.9947,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 132,
+"email": 1428,
+"idiom": "come to mind",
+"p": 0.9992,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 133,
+"email": 1454,
+"idiom": "pick someone's brain",
+"p": 0.9936,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 134,
+"email": 1474,
+"idiom": "around the clock",
+"p": 0.9911,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 135,
+"email": 1475,
+"idiom": "touch base",
+"p": 0.9999,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 136,
+"email": 1482,
+"idiom": "in light of",
+"p": 0.9441,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 137,
+"email": 1483,
+"idiom": "up and running",
+"p": 0.9278,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 138,
+"email": 1483,
+"idiom": "up and running",
+"p": 0.9759,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 139,
+"email": 1483,
+"idiom": "make a move",
+"p": 0.8331,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 140,
+"email": 1511,
+"idiom": "in light of",
+"p": 0.9495,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 141,
+"email": 1513,
+"idiom": "in light of",
+"p": 0.5521,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 142,
+"email": 1516,
+"idiom": "high and low",
+"p": 0.0483,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 143,
+"email": 1543,
+"idiom": "in business",
+"p": 0.0105,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 144,
+"email": 1569,
+"idiom": "have been around",
+"p": 0.0702,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 145,
+"email": 1579,
+"idiom": "in a nutshell",
+"p": 0.9988,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 146,
+"email": 1593,
+"idiom": "drop someone a line",
+"p": 0.9802,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 147,
+"email": 1593,
+"idiom": "pick someone's brain",
+"p": 0.9911,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 148,
+"email": 1610,
+"idiom": "go straight",
+"p": 0.0044,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 149,
+"email": 1620,
+"idiom": "yesterday's news",
+"p": 0.3837,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 150,
+"email": 1641,
+"idiom": "in light of",
+"p": 0.7461,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 151,
+"email": 1653,
+"idiom": "name names",
+"p": 0.997,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 152,
+"email": 1653,
+"idiom": "name names",
+"p": 0.9973,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 153,
+"email": 1653,
+"idiom": "make a move",
+"p": 0.9852,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 154,
+"email": 1660,
+"idiom": "game on",
+"p": 0.0002,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 155,
+"email": 1669,
+"idiom": "up to speed",
+"p": 0.9845,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 156,
+"email": 1696,
+"idiom": "on the button",
+"p": 0.0037,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 157,
+"email": 1696,
+"idiom": "on the button",
+"p": 0.0501,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 158,
+"email": 1713,
+"idiom": "have a few",
+"p": 0.1166,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 159,
+"email": 1714,
+"idiom": "make a move",
+"p": 0.9889,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 160,
+"email": 1728,
+"idiom": "bar none",
+"p": 0.9998,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 161,
+"email": 1730,
+"idiom": "go west",
+"p": 0.0081,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 162,
+"email": 1739,
+"idiom": "in the offing",
+"p": 0.7092,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 163,
+"email": 1765,
+"idiom": "in broad daylight",
+"p": 0.9965,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 164,
+"email": 1765,
+"idiom": "anything goes",
+"p": 0.1,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 165,
+"email": 1767,
+"idiom": "with a view to",
+"p": 0.963,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 166,
+"email": 1785,
+"idiom": "tip the scales",
+"p": 0.9973,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 167,
+"email": 1786,
+"idiom": "what goes around comes around",
+"p": 0.9999,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 168,
+"email": 1794,
+"idiom": "keep someone posted",
+"p": 0.1473,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 169,
+"email": 1796,
+"idiom": "to boot",
+"p": 0.9245,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 170,
+"email": 1799,
+"idiom": "take to the hills",
+"p": 0.0165,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 171,
+"email": 1815,
+"idiom": "in the pipeline",
+"p": 0.5874,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 172,
+"email": 1839,
+"idiom": "better late than never",
+"p": 1.0,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 173,
+"email": 1844,
+"idiom": "have a few",
+"p": 0.1079,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 174,
+"email": 1864,
+"idiom": "get the better of",
+"p": 0.9465,
+"marked": true,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 175,
+"email": 1885,
+"idiom": "make a move",
+"p": 0.8919,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 176,
+"email": 1889,
+"idiom": "at the end of the day",
+"p": 0.9145,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 177,
+"email": 1897,
+"idiom": "take liberties",
+"p": 0.9705,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 178,
+"email": 1906,
+"idiom": "in business",
+"p": 0.0036,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 179,
+"email": 1913,
+"idiom": "hang tough",
+"p": 1.0,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 180,
+"email": 1931,
+"idiom": "out to lunch",
+"p": 0.1537,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": false
+},
+{
+"hit": 181,
+"email": 1934,
+"idiom": "in my book",
+"p": 0.0656,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+},
+{
+"hit": 182,
+"email": 1936,
+"idiom": "down the road",
+"p": 0.1983,
+"marked": false,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 183,
+"email": 1946,
+"idiom": "in light of",
+"p": 0.797,
+"marked": true,
+"phrase_is_the_idiom": true,
+"figurative": true
+},
+{
+"hit": 184,
+"email": 1999,
+"idiom": "on and off",
+"p": 0.1499,
+"marked": false,
+"phrase_is_the_idiom": false,
+"figurative": null
+}
+]
+}

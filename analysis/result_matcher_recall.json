@@ -1,63 +1,63 @@
 {
  "n": 48395,
- "recall": 0.9460894720528981,
+ "recall": 0.9009608430622998,
  "by_variant": {
   "identical": {
    "n": 23513,
-   "hit": 23019
+   "hit": 23158
   },
   "combined-inflection": {
    "n": 5080,
-   "hit": 4348
+   "hit": 3942
   },
   "inflection": {
    "n": 8183,
-   "hit": 7867
+   "hit": 7874
   },
   "misc": {
    "n": 987,
-   "hit": 438
+   "hit": 421
   },
   "dashes": {
    "n": 3217,
-   "hit": 3145
+   "hit": 3153
   },
   "deletion-determiner": {
    "n": 612,
-   "hit": 582
+   "hit": 267
   },
   "combined-other": {
    "n": 1410,
-   "hit": 1159
+   "hit": 551
   },
   "determiner-broad": {
    "n": 765,
-   "hit": 756
+   "hit": 523
   },
   "case": {
    "n": 1665,
-   "hit": 1649
+   "hit": 1650
   },
   "insertion-other": {
    "n": 1409,
-   "hit": 1310
+   "hit": 759
   },
   "determiner-narrow": {
    "n": 452,
-   "hit": 439
+   "hit": 451
   },
   "possessive": {
    "n": 562,
-   "hit": 555
+   "hit": 556
   },
   "insertion-determiner": {
    "n": 374,
-   "hit": 353
+   "hit": 131
   },
   "objective": {
    "n": 166,
    "hit": 166
   }
  },
- "ms_per_sentence": 3.280979440024796
+ "ms_per_sentence": 3.1089368736439713
 }

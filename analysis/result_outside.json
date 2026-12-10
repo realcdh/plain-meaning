@@ -1,0 +1,111 @@
+{
+ "email": {
+  "n_emails": 2000,
+  "with_listed_idiom": 149,
+  "with_figurative_mark": 99,
+  "with_vague_time": 226,
+  "idiom_hits": 185,
+  "marked_figurative": 123,
+  "top_marked": [
+   [
+    "in light of",
+    10
+   ],
+   [
+    "make a move",
+    7
+   ],
+   [
+    "have a cow",
+    5
+   ],
+   [
+    "in the long run",
+    4
+   ],
+   [
+    "up and running",
+    4
+   ],
+   [
+    "pick someone's brain",
+    4
+   ],
+   [
+    "face to face",
+    4
+   ],
+   [
+    "touch base",
+    4
+   ],
+   [
+    "get the better of",
+    3
+   ],
+   [
+    "drop someone a line",
+    3
+   ],
+   [
+    "in a nutshell",
+    3
+   ],
+   [
+    "name names",
+    3
+   ],
+   [
+    "in the pipeline",
+    3
+   ],
+   [
+    "come to mind",
+    3
+   ],
+   [
+    "have been around",
+    2
+   ]
+  ]
+ },
+ "semeval_web": {
+  "n": 137,
+  "n_literal": 27,
+  "n_idiomatic": 110,
+  "idiom_types": [
+   "banana republic",
+   "basket case",
+   "couch potato",
+   "dutch courage",
+   "pecking order",
+   "rock bottom",
+   "shrinking violet",
+   "sitting duck"
+  ],
+  "finder_found": 113,
+  "false_alarms": 0,
+  "caught": 88,
+  "false_alarm_rate": 0.0,
+  "figurative_recall": 0.8,
+  "before_name_rule": {
+   "false_alarms": 21,
+   "caught": 92
+  }
+ },
+ "email_hand_check": {
+  "hits": 185,
+  "phrase_correct": 141,
+  "finder_precision": 0.7621621621621621,
+  "wrong_phrase_marked": 19,
+  "literal": 33,
+  "literal_marked": 8,
+  "figurative": 108,
+  "figurative_marked": 96,
+  "all_marks": 123,
+  "emails_with_a_right_mark": 83,
+  "note": "labels by one annotator (the AI coding assistant), not by people",
+  "marks_that_are_right": 0.7804878048780488,
+  "flag_everything_marks_right": 0.5837837837837838
+ }
+}

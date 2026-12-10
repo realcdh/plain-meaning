@@ -92,6 +92,17 @@ export function vagueTime(text) {
   return hits.sort((x, y) => x.a - y.a);
 }
 
+// "Basket Case 2", "Banana Republic coupons", "a band called Rock Bottom": a phrase written in Title Case (two or more
+// capitalised words, not ALL CAPS) is almost always a name or title, which the model would read as the idiom
+// (21 of 27 such rows marked in SemEval-2022 web sentences — analysis/10_outside.py), so it is not marked.
+const SMALL = new Set(['a', 'an', 'the', 'of', 'and', 'or', 'in', 'on', 'at', 'to', 'for', 'by', 'with']);
+export function looksLikeName(phrase) {
+  const w = phrase.match(/[A-Za-z][A-Za-z']*/g) || [];
+  const big = w.filter(x => !SMALL.has(x.toLowerCase()));
+  if (big.length < 2 || phrase === phrase.toUpperCase()) return false;
+  return big.every(x => x[0] === x[0].toUpperCase());
+}
+
 // full analysis of a text: every known phrase found, with its figurative probability and plain meaning
 export async function analyze(text, { threshold } = {}) {
   const thr = threshold ?? weights.threshold;
@@ -101,8 +112,9 @@ export async function analyze(text, { threshold } = {}) {
     for (const h of matcher.find(s)) {
       const p = await score(s, h.a, h.b, h.idiom, cache);
       const g = glossOf.get(h.idiom) || {};
-      out.push({ kind: 'idiom', a: off + h.a, b: off + h.b, phrase: text.slice(off + h.a, off + h.b), idiom: h.idiom,
-        p, figurative: p >= thr, gloss: g.gloss || null, url: g.url || null });
+      const phrase = text.slice(off + h.a, off + h.b); const name = looksLikeName(phrase);
+      out.push({ kind: 'idiom', a: off + h.a, b: off + h.b, phrase, idiom: h.idiom,
+        p, name, figurative: !name && p >= thr, gloss: g.gloss || null, url: g.url || null });
     }
   }
   const time = vagueTime(text).filter(t => !out.some(o => t.a < o.b && o.a < t.b));

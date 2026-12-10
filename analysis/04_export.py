@@ -43,7 +43,11 @@ yt = y[sp == 'test']
 strict = e03.metrics(yt, (p_test >= 0.5).astype(int))
 strict['false_alarm_ci95'] = e03.cluster_ci(yt, (p_test >= 0.5).astype(int), d['idiom'][sp == 'test'], 'false_alarm_rate')
 json.dump({'experiment': res, 'strict_0_5_random_test': strict, 'matcher': {'n': mr['n'], 'recall': mr['recall']},
-           'glosses': {'types': len(types), 'with_gloss': sum(t in gl for t in types)}},
+           'glosses': {'types': len(types), 'with_gloss': sum(t in gl for t in types)},
+           'matcher_v1': {'recall': json.load(open(os.path.join(HERE, 'result_matcher_recall_v1.json')))['recall'],
+                          'email_hits': json.load(open(os.path.join(HERE, 'result_outside_matcher_v1.json')))['email']['idiom_hits']},
+           'agreement': json.load(open(os.path.join(HERE, 'result_agreement.json'))) if os.path.exists(os.path.join(HERE, 'result_agreement.json')) else None,
+           'outside': json.load(open(os.path.join(HERE, 'result_outside.json'))) if os.path.exists(os.path.join(HERE, 'result_outside.json')) else None},
           open(os.path.join(PROTO, 'data', 'results.json'), 'w'), indent=1)
 
 # parity sample: 150 random test rows (sentence, idiom char span, python probability)

@@ -1,0 +1,930 @@
+{
+ "annotator": "second annotator (an AI agent, blind to the first labels)",
+ "labels": [
+  {
+   "hit": 0,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 1,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 2,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 3,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 4,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 5,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 6,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 7,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 8,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 9,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 10,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 11,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 12,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 13,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 14,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 15,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 16,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 17,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 18,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 19,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 20,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 21,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 22,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 23,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 24,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 25,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 26,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 27,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 28,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 29,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 30,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 31,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 32,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 33,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 34,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 35,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 36,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 37,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 38,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 39,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 40,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 41,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 42,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 43,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 44,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 45,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 46,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 47,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 48,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 49,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 50,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 51,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 52,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 53,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 54,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 55,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 56,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 57,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 58,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 59,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 60,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 61,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 62,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 63,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 64,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 65,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 66,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 67,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 68,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 69,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 70,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 71,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 72,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 73,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 74,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 75,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 76,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 77,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 78,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 79,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 80,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 81,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 82,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 83,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 84,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 85,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 86,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 87,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 88,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 89,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 90,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 91,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 92,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 93,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 94,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 95,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 96,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 97,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 98,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 99,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 100,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 101,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 102,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 103,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 104,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 105,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 106,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 107,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 108,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 109,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 110,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 111,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 112,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 113,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 114,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 115,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 116,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 117,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 118,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 119,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 120,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 121,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 122,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 123,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 124,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 125,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 126,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 127,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 128,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 129,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 130,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 131,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 132,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 133,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 134,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 135,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 136,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 137,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 138,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 139,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 140,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 141,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 142,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 143,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 144,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 145,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 146,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 147,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 148,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 149,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 150,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 151,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 152,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 153,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 154,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 155,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 156,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 157,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 158,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 159,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 160,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 161,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 162,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 163,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 164,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 165,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 166,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 167,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 168,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 169,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 170,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 171,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 172,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 173,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 174,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 175,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 176,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 177,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 178,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 179,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 180,
+   "phrase_is_the_idiom": true,
+   "figurative": false
+  },
+  {
+   "hit": 181,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  },
+  {
+   "hit": 182,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 183,
+   "phrase_is_the_idiom": true,
+   "figurative": true
+  },
+  {
+   "hit": 184,
+   "phrase_is_the_idiom": false,
+   "figurative": null
+  }
+ ]
+}

@@ -8,7 +8,7 @@ let ready = false, last = null;
 const EXAMPLES = {
   work: `Hi Sam,
 
-Can we touch base on Monday about the launch? Right now the budget is up in the air and the new design is on the back burner. I don't want us to drop the ball on this launch. At the end of the day, it's your call.
+Can we touch base on Monday about the launch? The budget is still up in the air. The new design is on the back burner. I don't want us to drop the ball on this launch. At the end of the day, it's your call.
 
 Also, someone spilled the beans all over the kitchen floor, and a balloon from the party is still floating up in the air by the window.
 
@@ -72,7 +72,7 @@ function esc(s) { return s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 
 function visible() {
   const thr = $('#sens').value === 'strict' ? STRICT : last.res.threshold;
-  return last.res.items.map(x => x.kind === 'idiom' ? { ...x, figurative: x.p >= thr } : x);
+  return last.res.items.map(x => x.kind === 'idiom' ? { ...x, figurative: !x.name && x.p >= thr } : x);
 }
 
 function render() {
@@ -127,7 +127,7 @@ function render() {
     cards.append(li);
   });
 
-  $('#lit').innerHTML = literal.map(x => `<li>“${esc(x.phrase)}” — model estimate ${Math.round(x.p * 100)} % figurative, so read as literal here.</li>`).join('');
+  $('#lit').innerHTML = literal.map(x => x.name ? `<li>“${esc(x.phrase)}” — written like a name or title, so not marked.</li>` : `<li>“${esc(x.phrase)}” — model estimate ${Math.round(x.p * 100)} % figurative, so read as literal here.</li>`).join('');
   $('#lit-box').hidden = literal.length === 0;
   $('#copy-gloss').hidden = !reading || nFig === 0;
 }

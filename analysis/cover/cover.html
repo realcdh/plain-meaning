@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>cover</title>
+<style>
+  html, body { margin: 0; width: 1200px; height: 800px; background: #fbfaf7; color: #1d1d1b;
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .wrap { box-sizing: border-box; width: 1200px; height: 800px; padding: 64px 72px; display: grid;
+    grid-template-columns: 440px 1fr; gap: 56px; align-items: center; }
+  h1 { font-size: 64px; line-height: 1.05; margin: 0 0 20px; letter-spacing: -0.5px; }
+  .lede { font-size: 27px; line-height: 1.35; margin: 0 0 36px; color: #33332f; }
+  .stat { border-top: 3px solid #1f4f8a; padding-top: 18px; font-size: 21px; line-height: 1.4; color: #4a4a46; }
+  .stat b { display: block; font-size: 44px; color: #1f4f8a; line-height: 1.1; margin-bottom: 6px; }
+  .shot { background: #fff; border: 1px solid #cfcac0; border-radius: 14px; padding: 26px 28px; }
+  .shot img { width: 100%; display: block; }
+  .row { display: flex; gap: 14px; margin-top: 18px; font-size: 20px; line-height: 1.35; }
+  .tag { flex: 0 0 auto; font-weight: 700; padding: 3px 10px; border-radius: 6px; }
+  .fig { background: #fff0b3; color: #5c3c00; border: 2px solid #8a5a00; }
+  .lit { background: #eeede8; color: #33332f; border: 2px solid #cfcac0; }
+  .foot { margin-top: 22px; font-size: 17px; color: #4a4a46; }
+</style></head>
+<body><div class="wrap">
+  <div>
+    <h1>Plain Meaning</h1>
+    <p class="lede">Marks the idioms a literal reader would have to guess at, only where the sentence uses them figuratively.</p>
+    <div class="stat"><b id="fa"></b>of literal uses marked on held-out sentences, where a cliché list marks 100 %</div>
+  </div>
+  <div>
+    <div class="shot"><img id="img" alt=""></div>
+    <div class="row"><span class="tag fig" id="p1"></span><span>“The budget is still up in the air.” Marked, with its plain meaning.</span></div>
+    <div class="row"><span class="tag lit" id="p2"></span><span>“The balloon floated up in the air.” Left alone.</span></div>
+    <p class="foot">Runs in the browser. No account, no server, nothing stored.</p>
+  </div>
+</div></body></html>

@@ -17,3 +17,16 @@ python3 07_screens.py http://127.0.0.1:8000/ shots           # screenshots + tim
 ```
 
 The `result_*.json` files here are the outputs used in the write-up.
+
+Outside-domain checks (round 2):
+
+```
+python3 09_probe.py http://127.0.0.1:8000/          # 10 contrast sentences, result_probe.json
+python3 10_outside.py http://127.0.0.1:8000/        # needs analysis/data/outside/: aeslc_train.parquet (https://huggingface.co/datasets/Yale-LILY/aeslc, train split)
+                                                    # and the SemEval-2022 Task 2 csvs (train_zero_shot, train_one_shot, dev, dev_gold) from
+                                                    # https://github.com/H-TayyarMadabushi/SemEval_2022_Task2-idiomaticity (used for evaluation only, not included here)
+python3 11_agreement.py                             # agreement of the two label sets, result_agreement.json
+```
+
+`email_hit_labels.json` (first annotator, the AI coding assistant, who saw the model's marks) and `email_hit_labels_annotator2.json`
+(a second AI agent that saw neither) hold labels only, no email text. `result_*_v1.json` were made with the earlier, looser phrase finder.

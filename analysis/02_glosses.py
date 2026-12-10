@@ -9,7 +9,7 @@ sense — the plain meaning a reader needs (e.g. "touch base": the baseball sens
 Writes data/glosses.json {idiom: {gloss, url}}; keeps data/kaikki_cache.json so a re-run never re-downloads, and
 refuses to overwrite a larger gloss file with a smaller one (D46).
 """
-import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, 'data', 'glosses.json')
@@ -49,7 +49,7 @@ def pick(entries):
             continue
         for s_i, s in enumerate(e.get('senses', [])):
             tags = set(s.get('tags', []))
-            g = (s.get('glosses') or [''])[-1].strip()
+            g = re.sub(r';\s*\(more literally\).*$', '.', (s.get('glosses') or [''])[-1].strip())  # keep the figurative part only
             if not g or tags & {'literally', 'form-of', 'alt-of'} or g.lower().startswith(('alternative', 'misspelling')):
                 continue
             cands.append((0 if tags & PREFER else 1, pos_i, s_i, g))

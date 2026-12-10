@@ -13,7 +13,7 @@ with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(); pg.goto(sys.argv[1].rstrip('/') + '/index.html')
     pg.wait_for_function("document.getElementById('status').textContent.startsWith('Ready')", timeout=180000)
     r = pg.evaluate("""async (S) => { const e = await import('./js/engine.js'); const out = {};
-      for (const s of S) { const r = await e.analyze(s); out[s] = r.items.map(x => ({idiom: x.idiom, p: x.p, flagged: x.p >= r.threshold})); }
+      for (const s of S) { const r = await e.analyze(s); out[s] = r.items.map(x => ({idiom: x.idiom, p: x.p, flagged: x.figurative})); }
       return out; }""", S)
     b.close()
 json.dump(r, open(os.path.join(HERE, 'result_probe.json'), 'w'), indent=1)

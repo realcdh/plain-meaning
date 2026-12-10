@@ -1,0 +1,27 @@
+{
+ "n": 185,
+ "raw_agreement": 0.9027027027027027,
+ "kappa": 0.8257912634057024,
+ "annotator1": {
+  "lit": 33,
+  "not": 44,
+  "fig": 108
+ },
+ "annotator2": {
+  "lit": 18,
+  "not": 55,
+  "fig": 112
+ },
+ "agreed": 167,
+ "on_agreed": {
+  "figurative": 107,
+  "figurative_marked": 95,
+  "literal": 17,
+  "literal_marked": 2,
+  "not_the_idiom": 43,
+  "not_the_idiom_marked": 19,
+  "marks": 116,
+  "marks_that_are_right": 0.8189655172413793
+ },
+ "annotator2_marks_right": 0.7967479674796748
+}
