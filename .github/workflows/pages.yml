@@ -1,0 +1,32 @@
+name: Deploy Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      # transformers.js 4.3.2 is fetched at deploy time (unmodified npm file, hash pinned) and served from this site.
+      # It is not committed because GitHub's secret scanner flags a string inside the minified library.
+      - name: Fetch pinned transformers.js
+        run: |
+          curl -sfL -o vendor/transformers.min.js https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.min.js
+          echo "8b5a3171f8876bab2b1820a7d65eb87628e3d30bb5ea85b9dd398e76eb34decb  vendor/transformers.min.js" | sha256sum -c -
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4

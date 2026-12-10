@@ -4,3 +4,4 @@ node_modules/
 analysis/data/
 analysis/shots/
 __pycache__/
+vendor/transformers.min.js
